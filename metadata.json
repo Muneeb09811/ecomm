@@ -1,0 +1,6 @@
+{
+  "name": "AuraMarket AI",
+  "description": "Premium AI-powered multi-vendor eCommerce ecosystem with futuristic glassmorphism UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
